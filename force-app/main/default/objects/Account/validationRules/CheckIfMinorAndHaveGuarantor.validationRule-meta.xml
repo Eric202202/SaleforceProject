@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CheckIfMinorAndHaveGuarantor</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    FLOOR((TODAY() - PersonBirthdate) / 365.25) &lt; 18,
+    ISBLANK(Guarantor__c)
+)</errorConditionFormula>
+    <errorMessage>If the client is under 18y old, he must have a guarantor</errorMessage>
+</ValidationRule>

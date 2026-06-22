@@ -1,0 +1,13 @@
+<template>
+    <lightning-card title="Loan Calculator">
+        <lightning-input label="Capitale Richiesto" type="number" name="amount" onchange={handleChange}></lightning-input>
+        <lightning-input label="Tasso d’Interesse percentuale" type="number" name="rate" onchange={handleChange}></lightning-input>
+        <lightning-input label="Durata in Mesi" type="number" name="months" onchange={handleChange}></lightning-input>
+
+        <lightning-button label="Calcola" onclick={calculate}></lightning-button>
+
+        <template if:true={monthlyInstallment}>
+            <p>Rata mensile stimata: {monthlyInstallment}</p>
+        </template>
+    </lightning-card>
+</template>

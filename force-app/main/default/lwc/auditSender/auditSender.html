@@ -1,0 +1,18 @@
+<template>
+    <lightning-card title="Audit Sender">
+        <div class="slds-p-around_medium">
+
+            <lightning-input
+                label="Audit Note"
+                value={auditValue}
+                onchange={handleInputChange}>
+            </lightning-input>
+
+            <lightning-button
+                label="Invia Notifica"
+                onclick={sendNotification}>
+            </lightning-button>
+            
+        </div>
+    </lightning-card>
+</template>
